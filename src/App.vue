@@ -1,15 +1,9 @@
 <script setup lang="ts">
-import { invoke } from "@tauri-apps/api/core";
-import { reactive } from "vue";
+// import { reactive } from "vue";
 
-async function api() {
-  const data = await invoke("api");
-  console.log("api:data:", data);
-}
-
-const playState = reactive({
-  isPlaying: false,
-});
+// const playState = reactive({
+//   isPlaying: false,
+// });
 </script>
 
 <template>
