@@ -1,4 +1,7 @@
+import naive from "naive-ui";
 import { createApp } from "vue";
-import App from "./App.vue";
+import Root from "./Root.vue";
 
-createApp(App).mount("#app");
+const app = createApp(Root);
+app.use(naive);
+app.mount("#app");
