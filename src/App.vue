@@ -33,13 +33,21 @@
 </template>
 
 <style scoped>
-.player-container {
+.container {
   width: 100vw;
   height: 100vh;
+  overflow: hidden;
+}
+
+.player-container {
+  width: 100%;
+  height: 100%;
   box-sizing: border-box;
   border: 1px solid #fff;
 }
+
 .player {
+  display: block;
   width: 100%;
   height: 100%;
 }
